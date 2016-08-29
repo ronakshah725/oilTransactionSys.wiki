@@ -4,7 +4,7 @@ software for oil traders who are trying to buy and sell oil for their clients. T
 
 ## Application 
 
-### **URL**: [Oil Transaction System website](http://tinyurl.com/zoj8m46)
+### **URL**: [Oil Transaction System website](http://54.163.131.104:8080/oilTransactionSys/)
 
 ### **Credentials**
 
